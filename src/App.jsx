@@ -204,7 +204,7 @@ export default function App() {
               e.stopPropagation();
               setDropdownOpen(!dropdownOpen);
             }}
-            className="flex items-center gap-2 pl-4 pr-3 py-3 rounded-2xl text-sm font-bold shadow-xl transition-all hover:scale-105 active:scale-95 min-w-[160px] justify-between border-2 border-white/10"
+            className="flex items-center gap-2 pl-3 pr-2 py-2 md:pl-4 md:pr-3 md:py-3 rounded-2xl text-xs md:text-sm font-bold shadow-xl transition-all hover:scale-105 active:scale-95 min-w-[120px] md:min-w-[160px] justify-between border-2 border-white/10 "
             style={{
               background: safeTheme.card,
               color: safeTheme.text,
